@@ -6,7 +6,9 @@
 
 def main():
     nombre=input("¿Cómo te llamas?: ")
+    edad=input("¿Cuántos años tienes?: ")
     print ("Hola",nombre,"Bienvenido a mi mundo")
+    print ("Tu edad es:", edad)
 
 if __name__=="__main__":
     main()
